@@ -6,6 +6,7 @@
 4. rake environment elasticsearch:import:all
 5. rails c
 * User.search("user*2").records.to_a
+
 ## Implement
 1. Install elastic-server
 * https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-14-04
