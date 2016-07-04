@@ -5,7 +5,7 @@
 3. rake db:seed
 4. rake environment elasticsearch:import:all
 5. rails c
-* User.search("user*2").records.to_a
+  * User.search("user*2").records.to_a
 
 ## Implement
 1. Install elastic-server
