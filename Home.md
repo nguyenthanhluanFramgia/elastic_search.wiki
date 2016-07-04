@@ -9,6 +9,6 @@
 
 ## Implement
 1. Install elastic-server
-* https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-14-04
+  * https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-14-04
 2. Implement in rails
-* https://techmaster.vn/posts/33345/lap-trinh-ung-dung-ruby-on-rails
+  * https://techmaster.vn/posts/33345/lap-trinh-ung-dung-ruby-on-rails
