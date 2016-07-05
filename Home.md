@@ -21,13 +21,13 @@ Vậy khi tìm kiếm một bản ghi nào đó trong DB thay vì phải duyệt
 ## Implement
 1. Install elastic-server
   * Step 1. Install java 
-> sudo apt-get update
-> sudo apt-get install openjdk-7-jre
+    > sudo apt-get update
+    > sudo apt-get install openjdk-7-jre
   * Step 2. Install elastic search
-> wget https://download.elastic.co/elasticsearch/elasticsearch/elasticsearch-1.7.2.deb
-> sudo dpkg -i elasticsearch-1.7.2.deb
-> sudo update-rc.d elasticsearch defaults
-> curl -X GET 'http://localhost:9200'
+    > wget https://download.elastic.co/elasticsearch/elasticsearch/elasticsearch-1.7.2.deb
+    > sudo dpkg -i elasticsearch-1.7.2.deb
+    > sudo update-rc.d elasticsearch defaults
+    > curl -X GET 'http://localhost:9200'
 2. Implement in rails
   * Step 1. Cai dat Gem
 > gem 'elasticsearch-model'
